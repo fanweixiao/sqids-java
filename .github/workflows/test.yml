@@ -2,7 +2,7 @@ name: Continuous Testing
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "ci/verify-sqids-17" ]
   pull_request:
     branches: [ "main" ]
 
